@@ -1,5 +1,5 @@
 {
-  "name": "stableway2",
+  "name": "stableway",
   "version": "1.0.0",
   "main": "expo-router/entry",
   "dependencies": {
